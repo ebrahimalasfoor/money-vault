@@ -1117,6 +1117,8 @@ G.clash={show(el){
  addEventListener('keydown',kd);window.__clash=()=>({qs,i,lock,yr});intro();
  return ()=>{clearInterval(tm);removeEventListener('keydown',kd)}}};
 
+/* Direct QR link: index.html?play=1#scam opens the game straight away (demo check-in) */
+try{if(new URLSearchParams(location.search).has('play')&&!S.acct){S.acct='existing';S.tokens+=3;CO.thist('Direct QR link check-in',3);save()}}catch(e){}
 renderCoins();route();
 window.__mv={get S(){return S},CO,G,GAMES};
 }
